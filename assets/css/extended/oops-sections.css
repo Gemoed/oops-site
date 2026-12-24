@@ -18,21 +18,15 @@
     border-top: 1px solid var(--oops-line-strong);
 }
 
-.oops-feature-num {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+.oops-feature-tag {
     margin: 0 0 18px;
     color: var(--oops-cobalt);
     font-family: var(--font-mono);
     font-size: 10.5px;
     font-weight: 500;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.14em;
+    line-height: 1.4;
     text-transform: uppercase;
-}
-
-.oops-feature-num span {
-    color: var(--oops-muted);
 }
 
 .oops-feature-title {
@@ -291,6 +285,11 @@
     opacity: 0.72;
 }
 
+.oops-panel--cobalt .oops-panel-foot {
+    color: var(--oops-hero-muted);
+    opacity: 1;
+}
+
 .oops-private-card {
     margin: 24px 0;
     padding: 18px;
@@ -368,23 +367,24 @@
 
 .oops-point-list li {
     display: flex;
-    align-items: baseline;
-    gap: 14px;
+    align-items: flex-start;
+    gap: 12px;
     margin: 0;
-    padding: 12px 0;
+    padding: 13px 0;
     border-top: 1px solid var(--oops-line);
     color: var(--oops-ink-soft);
     font-size: 14px;
     line-height: 1.5;
 }
 
-.oops-point-list li span {
-    flex: 0 0 24px;
-    color: var(--oops-cobalt);
-    font-family: var(--font-mono);
-    font-size: 9.5px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
+.oops-point-list li::before {
+    content: "";
+    flex: 0 0 6px;
+    width: 6px;
+    height: 6px;
+    margin-top: 0.48em;
+    border-radius: 50%;
+    background: var(--oops-cobalt);
 }
 
 .oops-badge-list {
@@ -442,10 +442,6 @@
     align-items: end;
 }
 
-.oops-get .oops-kicker {
-    color: var(--oops-panel-muted);
-}
-
 .oops-get-copy {
     max-width: 42ch;
     margin: 20px 0 28px;
@@ -499,8 +495,8 @@
 
 .oops-req-list li {
     display: flex;
-    align-items: baseline;
-    gap: 14px;
+    align-items: flex-start;
+    gap: 12px;
     margin: 0;
     padding: 14px 0;
     border-top: 1px solid var(--oops-panel-line);
@@ -509,12 +505,14 @@
     line-height: 1.5;
 }
 
-.oops-req-list li span {
-    flex: 0 0 24px;
-    color: #A2D2FF;
-    font-family: var(--font-mono);
-    font-size: 9.5px;
-    letter-spacing: 0.08em;
+.oops-req-list li::before {
+    content: "";
+    flex: 0 0 6px;
+    width: 6px;
+    height: 6px;
+    margin-top: 0.48em;
+    border-radius: 50%;
+    background: #A2D2FF;
 }
 
 .oops-req-note {
@@ -552,9 +550,9 @@
 
 .oops-faq-item summary {
     display: grid;
-    grid-template-columns: 34px minmax(0, 1fr) 20px;
+    grid-template-columns: minmax(0, 1fr) 20px;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
     padding: 20px 0;
     color: var(--oops-ink);
     font-family: var(--font-body);
@@ -576,14 +574,6 @@
 .oops-faq-item summary:focus-visible {
     outline: 2px solid var(--oops-cobalt);
     outline-offset: 3px;
-}
-
-.oops-faq-index {
-    color: var(--oops-muted);
-    font-family: var(--font-mono);
-    font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 0.10em;
 }
 
 .oops-faq-question {
@@ -620,7 +610,7 @@
 }
 
 .oops-faq-answer {
-    padding: 0 30px 22px 48px;
+    padding: 0 34px 22px 0;
     color: var(--oops-muted);
     font-size: 14.5px;
     line-height: 1.65;
@@ -706,8 +696,13 @@
 
 @media screen and (max-width: 760px) {
     .oops-hero-stage {
-        margin-top: 30px;
+        margin-top: 24px;
         padding: 0 14px;
+    }
+
+    .oops-stage-note {
+        margin: 0 2px 8px;
+        font-size: 9.5px;
     }
 
     .oops-hero-inner {
@@ -763,11 +758,12 @@
     }
 
     .oops-bcard-kicker {
-        font-size: 7px;
+        font-size: 8px;
+        letter-spacing: 0.06em;
     }
 
     .oops-bcard > span:last-child {
-        font-size: 9px;
+        font-size: 9.5px;
     }
 
     .oops-browser-shortcuts {
@@ -776,7 +772,7 @@
 
     .oops-browser-tabbar {
         padding: 8px 10px;
-        font-size: 8px;
+        font-size: 9px;
     }
 
     .oops-section-head {
@@ -792,7 +788,7 @@
     }
 
     .oops-faq-answer {
-        padding: 0 0 20px 48px;
+        padding: 0 26px 20px 0;
     }
 }
 
@@ -802,7 +798,7 @@
     }
 
     .oops-hero-meta {
-        font-size: 9px;
+        font-size: 9.5px;
         letter-spacing: 0.09em;
     }
 
@@ -850,14 +846,14 @@
     }
 
     .oops-faq-item summary {
-        grid-template-columns: 28px minmax(0, 1fr) 18px;
-        gap: 10px;
+        grid-template-columns: minmax(0, 1fr) 18px;
+        gap: 12px;
         padding: 17px 0;
         font-size: 15.5px;
     }
 
     .oops-faq-answer {
-        padding: 0 0 18px 38px;
+        padding: 0 26px 18px 0;
         font-size: 14px;
     }
 

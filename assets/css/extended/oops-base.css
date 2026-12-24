@@ -100,7 +100,7 @@
     --oops-btn-ink: #F8F7F0;
     --oops-hero-bg: #0C4BF2;
     --oops-hero-ink: #F8F7F0;
-    --oops-hero-muted: rgba(248, 247, 240, 0.72);
+    --oops-hero-muted: #DCE6FF;
     --oops-hero-line: rgba(248, 247, 240, 0.20);
     --oops-tint-sky: #E2ECFF;
     --oops-tint-lavender: #EDE6F6;
@@ -136,7 +136,7 @@ html[data-theme="dark"] {
     --oops-btn-ink: #070A15;
     --oops-hero-bg: #0A33B8;
     --oops-hero-ink: #F4F3EC;
-    --oops-hero-muted: rgba(244, 243, 236, 0.70);
+    --oops-hero-muted: #DCE6FF;
     --oops-hero-line: rgba(244, 243, 236, 0.18);
     --oops-tint-sky: rgba(107, 166, 255, 0.12);
     --oops-tint-lavender: rgba(205, 180, 219, 0.12);
@@ -169,7 +169,7 @@ html[data-theme="dark"] {
         --oops-btn-ink: #070A15;
         --oops-hero-bg: #0A33B8;
         --oops-hero-ink: #F4F3EC;
-        --oops-hero-muted: rgba(244, 243, 236, 0.70);
+        --oops-hero-muted: #DCE6FF;
         --oops-hero-line: rgba(244, 243, 236, 0.18);
         --oops-tint-sky: rgba(107, 166, 255, 0.12);
         --oops-tint-lavender: rgba(205, 180, 219, 0.12);
@@ -195,6 +195,7 @@ html[data-theme="dark"] {
 html {
     background: var(--oops-paper);
     scroll-behavior: smooth;
+    scroll-padding-top: 68px;
 }
 
 body {
@@ -240,6 +241,76 @@ body::before {
 ::selection {
     background: var(--oops-selection);
     color: var(--oops-ink);
+}
+
+/* Accessibility helpers */
+
+.oops-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+.oops-skip-link {
+    position: fixed;
+    top: 10px;
+    left: 12px;
+    z-index: 300;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 3px;
+    background: var(--oops-ink);
+    color: var(--oops-paper);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    transform: translateY(-200%);
+}
+
+.oops-skip-link:focus {
+    transform: none;
+    color: var(--oops-paper);
+}
+
+.oops-skip-link:focus-visible {
+    outline: 2px solid var(--oops-cobalt);
+    outline-offset: 3px;
+}
+
+#main:focus {
+    outline: none;
+}
+
+/* Visible keyboard focus for every interactive surface. */
+
+.oops-header a:focus-visible,
+.oops-theme-toggle:focus-visible,
+.oops-footer a:focus-visible,
+.oops-home a:focus-visible,
+.oops-home summary:focus-visible,
+.oops-jumpbar a:focus-visible,
+.toc a:focus-visible,
+.post-content a:focus-visible {
+    outline: 2px solid var(--oops-cobalt);
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+
+.oops-hero a:focus-visible,
+.oops-get a:focus-visible,
+.oops-panel a:focus-visible {
+    outline-color: #F8F7F0;
 }
 
 code,
@@ -291,6 +362,8 @@ samp {
 .oops-nav-links a {
     display: inline-flex;
     align-items: center;
+    min-height: 40px;
+    padding: 0 2px;
     color: var(--oops-ink);
     font-family: var(--font-mono);
     font-size: 11px;
@@ -352,8 +425,8 @@ samp {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 38px;
-    height: 38px;
+    width: 40px;
+    height: 40px;
     padding: 0;
     border: 1px solid transparent;
     border-radius: 3px;
@@ -380,14 +453,14 @@ html[data-theme="light"] .oops-theme-toggle .sun {
     align-items: center;
     justify-content: center;
     gap: 6px;
-    min-height: 38px;
-    padding: 0 15px;
+    min-height: 40px;
+    padding: 0 16px;
     border: 1px solid var(--oops-cobalt);
     border-radius: 3px;
     background: var(--oops-cobalt);
     color: var(--oops-btn-ink);
     font-family: var(--font-mono);
-    font-size: 11px;
+    font-size: 11.5px;
     font-weight: 600;
     letter-spacing: 0.12em;
     line-height: 1;
@@ -767,6 +840,10 @@ h6:hover .anchor {
 }
 
 .oops-footer-email {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    padding: 0 1px;
     color: var(--oops-cobalt);
     font-family: var(--font-mono);
     font-size: 12px;
@@ -784,11 +861,11 @@ h6:hover .anchor {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 9px;
+    gap: 4px;
 }
 
 .oops-footer-col h2 {
-    margin: 0 0 6px;
+    margin: 0 0 4px;
     color: var(--oops-muted);
     font-family: var(--font-mono);
     font-size: 10px;
@@ -803,6 +880,13 @@ h6:hover .anchor {
     font-size: 13.5px;
     line-height: 1.4;
     text-decoration: none;
+}
+
+.oops-footer-col a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 2px 0;
 }
 
 .oops-footer-col a:hover {
@@ -847,6 +931,10 @@ h6:hover .anchor {
 }
 
 .oops-footer-bottom a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 0 2px;
     color: var(--oops-ink);
     text-decoration: none;
 }
@@ -865,6 +953,10 @@ h6:hover .anchor {
 }
 
 @media screen and (max-width: 760px) {
+    html {
+        scroll-padding-top: 96px;
+    }
+
     .oops-container {
         padding: 0 20px;
     }
@@ -891,13 +983,15 @@ h6:hover .anchor {
         grid-column: 1 / -1;
         grid-row: 2;
         justify-content: center;
-        gap: 18px;
-        padding-top: 10px;
+        gap: 0 16px;
+        padding-top: 6px;
         border-top: 1px solid var(--oops-line);
     }
 
     .oops-nav-links a {
-        font-size: 10px;
+        min-height: 32px;
+        padding: 0 4px;
+        font-size: 10.5px;
     }
 
     body:not(.list) .main {
@@ -937,14 +1031,14 @@ h6:hover .anchor {
     }
 
     .oops-nav-cta {
-        min-height: 34px;
-        padding: 0 11px;
+        min-height: 36px;
+        padding: 0 12px;
         font-size: 10px;
     }
 
     .oops-theme-toggle {
-        width: 34px;
-        height: 34px;
+        width: 36px;
+        height: 36px;
     }
 
     .oops-footer-top {

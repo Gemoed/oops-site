@@ -85,7 +85,6 @@ glyph = "{ }"
 plateNote = "Apache 2.0 / Gemoed/oops"
 
 [showcase.builtIn]
-kicker = "[02] — Built in"
 title = "Protection is built in."
 summary = "Ad blocking, dark reading, HTTPS-Only, and private tabs ship in the build. There is no extension store to visit and no add-ons to install."
 panelNote = "Protection panel · illustrative"
@@ -116,7 +115,6 @@ text = "Dark Reader darkens pages for comfortable night reading."
 text = "HTTPS-Only upgrades connections before a page loads."
 
 [showcase.privateTab]
-kicker = "[03] — Private mode"
 title = "One tab. No history."
 summary = "Private tabs keep cookies, storage, and history isolated from your normal browsing. If a screen capture starts in a private tab, Oops shows a local warning using Android's screen-capture signal. Nothing is uploaded or stored."
 panelNote = "Private tab · local warning"
@@ -131,7 +129,6 @@ text = "No history entry"
 text = "Local screenshot warning"
 
 [compatibility]
-kicker = "[04] — Alpha build"
 title = "Get the alpha."
 lead = "Oops is in active pre-release. Download the APK from GitHub Releases and sideload it; there is no store account and no waiting list."
 requirements = [

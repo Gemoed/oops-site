@@ -11,14 +11,15 @@
             </h1>
             <p class="oops-hero-sub">{{ $home.hero.subheadline }}</p>
             <div class="oops-hero-actions">
-                <a class="oops-btn oops-btn--paper" href="{{ $home.hero.primaryCtaUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.hero.primaryCtaLabel }} <span aria-hidden="true">↓</span></a>
-                <a class="oops-text-link oops-text-link--light" href="{{ $home.hero.secondaryCtaUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.hero.secondaryCtaLabel }} <span aria-hidden="true">↗</span></a>
+                <a class="oops-btn oops-btn--paper" href="{{ $home.hero.primaryCtaUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.hero.primaryCtaLabel }} <span aria-hidden="true">↓</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
+                <a class="oops-text-link oops-text-link--light" href="{{ $home.hero.secondaryCtaUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.hero.secondaryCtaLabel }} <span aria-hidden="true">↗</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
             </div>
             <p class="oops-hero-meta">{{ $home.hero.metaNote }}</p>
         </div>
 
         <div class="oops-hero-stage">
-            <div class="oops-browser" role="img" aria-label="Preview of the Oops Android browser start page with protection toggles and local browsing stats">
+            <p class="oops-stage-note">Illustrative preview</p>
+            <div class="oops-browser" role="img" aria-label="Illustrative preview of the Oops Android browser start page with protection toggles and local browsing stats">
                 <div class="oops-browser-top">
                     <div class="oops-browser-status">
                         <span>9:41</span>
@@ -35,7 +36,7 @@
                     </div>
                 </div>
                 <div class="oops-browser-body">
-                    <aside class="oops-browser-side">
+                    <div class="oops-browser-side">
                         <div class="oops-side-brand">
                             {{- partial "oops_mark.html" . -}}
                             <span>Oops</span>
@@ -51,7 +52,7 @@
                         <div class="oops-side-pill"><span>uBlock Origin</span><b>ON</b></div>
                         <div class="oops-side-pill"><span>Dark Reader</span><b class="is-auto">AUTO</b></div>
                         <div class="oops-side-pill"><span>HTTPS-Only</span><b>ON</b></div>
-                    </aside>
+                    </div>
                     <div class="oops-browser-main">
                         <div class="oops-browser-search">
                             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
@@ -108,14 +109,13 @@
     <section class="oops-section oops-features" id="features" aria-labelledby="oops-features-title">
         <div class="oops-container">
             <header class="oops-section-head">
-                <p class="oops-kicker">[01] — Features</p>
-                <h2 class="oops-display" id="oops-features-title">Features<span class="oops-sup" aria-hidden="true">✦</span></h2>
+                <h2 class="oops-display" id="oops-features-title">Features</h2>
                 <p class="oops-section-lede">What is built into Oops, and what stays on your device.</p>
             </header>
             <div class="oops-feature-grid">
-                {{- range $i, $item := $home.highlights }}
+                {{- range $item := $home.highlights }}
                 <article class="oops-feature">
-                    <p class="oops-feature-num">#{{ printf "%02d" (add $i 1) }} <span>{{ $item.tag }}</span></p>
+                    <p class="oops-feature-tag">{{ $item.tag }}</p>
                     <h3 class="oops-feature-title">{{ $item.title }}</h3>
                     <p class="oops-feature-copy">{{ $item.summary }}</p>
                     <div class="oops-plate oops-plate--{{ $item.accent }} oops-plate--{{ $item.pattern }}" aria-hidden="true">
@@ -151,12 +151,11 @@
                     </div>
                 </div>
                 <div class="oops-split-copy">
-                    <p class="oops-kicker">{{ $home.showcase.builtIn.kicker }}</p>
                     <h2 class="oops-display oops-display--medium">{{ $home.showcase.builtIn.title }}</h2>
                     <p class="oops-body-lg">{{ $home.showcase.builtIn.summary }}</p>
                     <ul class="oops-point-list">
-                        {{- range $i, $point := $home.showcase.builtIn.points }}
-                        <li><span aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>{{ $point.text }}</li>
+                        {{- range $home.showcase.builtIn.points }}
+                        <li>{{ .text }}</li>
                         {{- end }}
                     </ul>
                 </div>
@@ -164,7 +163,6 @@
 
             <div class="oops-split oops-split--copy-first">
                 <div class="oops-split-copy">
-                    <p class="oops-kicker">{{ $home.showcase.privateTab.kicker }}</p>
                     <h2 class="oops-display oops-display--medium">{{ $home.showcase.privateTab.title }}</h2>
                     <p class="oops-body-lg">{{ $home.showcase.privateTab.summary }}</p>
                     <ul class="oops-badge-list">
@@ -197,19 +195,18 @@
     <section class="oops-get" id="download" aria-labelledby="oops-get-title">
         <div class="oops-container oops-get-grid">
             <div class="oops-get-copy-col">
-                <p class="oops-kicker oops-kicker--light">{{ $home.compatibility.kicker }}</p>
                 <h2 class="oops-display oops-display--light" id="oops-get-title">{{ $home.compatibility.title }}</h2>
                 <p class="oops-get-copy">{{ $home.compatibility.lead }}</p>
                 <div class="oops-hero-actions">
-                    <a class="oops-btn oops-btn--paper" href="{{ $home.compatibility.ctaUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.compatibility.ctaLabel }} <span aria-hidden="true">↓</span></a>
-                    <a class="oops-text-link oops-text-link--light" href="{{ $home.compatibility.issuesUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.compatibility.issuesLabel }} <span aria-hidden="true">↗</span></a>
+                    <a class="oops-btn oops-btn--paper" href="{{ $home.compatibility.ctaUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.compatibility.ctaLabel }} <span aria-hidden="true">↓</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
+                    <a class="oops-text-link oops-text-link--light" href="{{ $home.compatibility.issuesUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.compatibility.issuesLabel }} <span aria-hidden="true">↗</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
                 </div>
             </div>
             <div class="oops-req-card">
                 <p class="oops-req-heading">Before you install</p>
                 <ul class="oops-req-list">
-                    {{- range $i, $req := $home.compatibility.requirements }}
-                    <li><span aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>{{ $req }}</li>
+                    {{- range $req := $home.compatibility.requirements }}
+                    <li>{{ $req }}</li>
                     {{- end }}
                 </ul>
                 <p class="oops-req-note">{{ $home.compatibility.downloadNote }}</p>
@@ -220,15 +217,13 @@
     <section class="oops-section oops-faq-section" aria-labelledby="oops-faq-title">
         <div class="oops-container oops-faq-layout">
             <div class="oops-faq-side">
-                <p class="oops-kicker">[05] — FAQ</p>
                 <h2 class="oops-display oops-display--medium" id="oops-faq-title">Common<br>questions</h2>
                 <p class="oops-section-lede">Plain-English answers about privacy, updates, and your data.</p>
             </div>
             <div class="oops-faq-list">
-                {{- range $i, $item := $home.faq }}
+                {{- range $item := $home.faq }}
                 <details class="oops-faq-item">
                     <summary>
-                        <span class="oops-faq-index" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>
                         <span class="oops-faq-question">{{ $item.question }}</span>
                         <span class="oops-faq-icon" aria-hidden="true"></span>
                     </summary>

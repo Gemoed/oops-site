@@ -12,9 +12,9 @@
         <nav class="oops-footer-nav" aria-label="Footer">
             <div class="oops-footer-col">
                 <h2>Project</h2>
-                <a href="{{ site.Params.releasesURL }}" target="_blank" rel="noopener noreferrer">Download Alpha ↗</a>
-                <a href="{{ site.Params.repoURL }}" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
-                <a href="{{ site.Params.issuesURL }}" target="_blank" rel="noopener noreferrer">Report an Issue ↗</a>
+                <a href="{{ site.Params.releasesURL }}" target="_blank" rel="noopener noreferrer">Download Alpha <span aria-hidden="true">↗</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
+                <a href="{{ site.Params.repoURL }}" target="_blank" rel="noopener noreferrer">Source Code <span aria-hidden="true">↗</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
+                <a href="{{ site.Params.issuesURL }}" target="_blank" rel="noopener noreferrer">Report an Issue <span aria-hidden="true">↗</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
             </div>
             <div class="oops-footer-col">
                 <h2>Legal</h2>
@@ -34,39 +34,29 @@
     <div class="oops-container oops-footer-bottom">
         <p>© 2026 Oops Project (by Gemoed)</p>
         <p>Free and open source under Apache 2.0.</p>
-        <a href="#top">Back to top ↑</a>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
 </footer>
 
-<script>
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            var id = this.getAttribute("href").substr(1);
-            if (!id) { return; }
-            var target = document.getElementById(id);
-            if (!target) { return; }
-            e.preventDefault();
-            if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-                target.scrollIntoView({ behavior: "smooth" });
-            } else {
-                target.scrollIntoView();
-            }
-            history.pushState(null, null, `#${id}`);
-        });
-    });
-</script>
-
 {{- if (not site.Params.disableThemeToggle) }}
 <script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        const html = document.querySelector("html");
-        if (html.dataset.theme === "dark") {
-            html.dataset.theme = "light";
-            localStorage.setItem("pref-theme", "light");
-        } else {
-            html.dataset.theme = "dark";
-            localStorage.setItem("pref-theme", "dark");
-        }
-    });
+    (() => {
+        const toggle = document.getElementById("theme-toggle");
+        if (!toggle) return;
+        const html = document.documentElement;
+        const syncLabel = () => {
+            const next = html.dataset.theme === "dark" ? "light" : "dark";
+            const label = "Switch to " + next + " theme";
+            toggle.setAttribute("aria-label", label);
+            toggle.title = label + " (Alt + T)";
+        };
+        syncLabel();
+        toggle.addEventListener("click", () => {
+            const next = html.dataset.theme === "dark" ? "light" : "dark";
+            html.dataset.theme = next;
+            localStorage.setItem("pref-theme", next);
+            syncLabel();
+        });
+    })();
 </script>
 {{- end }}
