@@ -1,163 +1,23 @@
 [hero]
-eyebrow = "Oops Alpha · Android 8.0+"
-headlineLead = "The browser that"
-headlineRest = "keeps to"
-headlineAccent = "itself."
-subheadline = "A free, open-source Android browser with zero accounts, zero tracking, and ad blocking built in."
-primaryCtaLabel = "Download Alpha"
+title = "Oops"
+subheadline = "An Android web browser."
+primaryCtaLabel = "Download"
 primaryCtaUrl = "https://github.com/Gemoed/oops/releases"
-secondaryCtaLabel = "View source"
+secondaryCtaLabel = "GitHub"
 secondaryCtaUrl = "https://github.com/Gemoed/oops"
-metaNote = "Free & open source · arm64-v8a · Zero accounts"
 
-[[stats]]
-value = "0"
-label = "Accounts"
-note = "No sign-up, ever"
+[[features]]
+title = "Ad blocking"
+summary = "uBlock Origin is built in and blocks ads and trackers before they appear on the page."
 
-[[stats]]
-value = "0"
-label = "Trackers"
-note = "No analytics or crash SDKs"
+[[features]]
+title = "Dark mode"
+summary = "Dark Reader is built in and darkens pages for night reading, with no extension to install."
 
-[[stats]]
-value = "0"
-label = "Ads"
-note = "No ad network in the app"
+[[features]]
+title = "Private tabs"
+summary = "Private tabs keep cookies, storage, and history separate from normal browsing, and clear them when you close the tab."
 
-[[stats]]
-value = "100%"
-label = "On-device"
-note = "Local-only browsing data"
-
-[[highlights]]
-tag = "PRIVACY"
-title = "Zero tracking"
-summary = "No accounts, analytics, crash SDKs, or ad network. Pages load straight from the sites you visit."
-accent = "cobalt"
-pattern = "dots"
-glyph = "Ø"
-plateNote = "0 telemetry / 0 profiles"
-
-[[highlights]]
-tag = "STORAGE"
-title = "Local by default"
+[[features]]
+title = "Data stays on your device"
 summary = "Tabs, history, bookmarks, downloads, and preferences stay on your device. Android cloud backup is off."
-accent = "sky"
-pattern = "grid"
-glyph = "▣"
-plateNote = "Room + DataStore / on-device"
-
-[[highlights]]
-tag = "BLOCKING"
-title = "Ads don't load"
-summary = "uBlock Origin is included in the build. It blocks ads and trackers before they appear on the page."
-accent = "paper"
-pattern = "lines"
-glyph = "//"
-plateNote = "uBlock Origin / included"
-
-[[highlights]]
-tag = "READING"
-title = "Dark mode built in"
-summary = "Dark Reader is included and darkens pages for comfortable night reading, with no extension to install."
-accent = "lavender"
-pattern = "rings"
-glyph = "☼"
-plateNote = "Dark Reader / auto"
-
-[[highlights]]
-tag = "ENGINE"
-title = "GeckoView inside"
-summary = "Current web standards, steady rendering, and strong privacy controls from Mozilla's GeckoView engine."
-accent = "rose"
-pattern = "scan"
-glyph = "◈"
-plateNote = "GeckoView / Android"
-
-[[highlights]]
-tag = "SOURCE"
-title = "Full source on GitHub"
-summary = "The source is published under Apache 2.0. Read it, build it, or check any claim on this page. No hidden binaries."
-accent = "paper"
-pattern = "dots"
-glyph = "{ }"
-plateNote = "Apache 2.0 / Gemoed/oops"
-
-[showcase.builtIn]
-title = "Protection is built in."
-summary = "Ad blocking, dark reading, HTTPS-Only, and private tabs ship in the build. There is no extension store to visit and no add-ons to install."
-panelNote = "Protection panel · illustrative"
-
-[[showcase.builtIn.toggles]]
-label = "uBlock Origin"
-value = "ON"
-
-[[showcase.builtIn.toggles]]
-label = "Dark Reader"
-value = "AUTO"
-
-[[showcase.builtIn.toggles]]
-label = "HTTPS-Only"
-value = "ON"
-
-[[showcase.builtIn.toggles]]
-label = "Private screenshots"
-value = "BLOCK"
-
-[[showcase.builtIn.points]]
-text = "uBlock Origin blocks ads, trackers, and other page clutter."
-
-[[showcase.builtIn.points]]
-text = "Dark Reader darkens pages for comfortable night reading."
-
-[[showcase.builtIn.points]]
-text = "HTTPS-Only upgrades connections before a page loads."
-
-[showcase.privateTab]
-title = "One tab. No history."
-summary = "Private tabs keep cookies, storage, and history isolated from your normal browsing. If a screen capture starts in a private tab, Oops shows a local warning using Android's screen-capture signal. Nothing is uploaded or stored."
-panelNote = "Private tab · local warning"
-
-[[showcase.privateTab.badges]]
-text = "Isolated cookies"
-
-[[showcase.privateTab.badges]]
-text = "No history entry"
-
-[[showcase.privateTab.badges]]
-text = "Local screenshot warning"
-
-[compatibility]
-title = "Get the alpha."
-lead = "Oops is in active pre-release. Download the APK from GitHub Releases and sideload it; there is no store account and no waiting list."
-requirements = [
-    "Android 8.0 or newer (minSdk 26)",
-    "arm64-v8a devices (64-bit ARM)",
-    "Sideloaded APK from GitHub Releases — no Play Store account",
-]
-downloadNote = "Expect rough edges while features stabilize. Keep backups of anything important and report bugs on GitHub Issues."
-ctaLabel = "Download Alpha"
-ctaUrl = "https://github.com/Gemoed/oops/releases"
-issuesLabel = "Report an issue"
-issuesUrl = "https://github.com/Gemoed/oops/issues"
-
-[[faq]]
-question = "Is it really free with no ads?"
-answer = "Yes. Oops is free and open source under Apache 2.0. There are no accounts, subscriptions, paid tiers, or ads inside the browser, and no hidden analytics or crash-reporting SDKs."
-
-[[faq]]
-question = "What data leaves my device?"
-answer = "Only what a site or service you choose needs to work: direct requests to websites you visit, search suggestions sent to your selected search provider, the remote !bang catalog at services.helium.imput.net/bangs.json, and filter-list updates for the bundled extensions. Oops Project runs no tracking servers and never proxies your browsing."
-
-[[faq]]
-question = "Why is the alpha on GitHub Releases?"
-answer = "The alpha is distributed as a sideloaded APK on GitHub Releases while core features stabilize. You can review the source code and every release note before installing, and updates install straight from the releases page."
-
-[[faq]]
-question = "How do I report a bug or request a feature?"
-answer = "Open an issue at github.com/Gemoed/oops/issues. Please never post passwords, private URLs, or sensitive personal data in public issues. For private matters, email oopsbrowser@proton.me."
-
-[[faq]]
-question = "How do I delete all my data?"
-answer = "Everything Oops stores lives on your device. Use Clear browsing data in the app or uninstall Oops to remove all local data. There is no account or cloud copy for us to delete."

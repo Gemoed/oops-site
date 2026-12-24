@@ -11,7 +11,7 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-    description = "Oops is a free, open-source Android browser built on GeckoView, with built-in ad blocking, dark reading, HTTPS-Only mode, and no accounts."
+    description = "An Android web browser with built-in ad blocking and dark mode."
     contactEmail = "oopsbrowser@proton.me"
     repoURL = "https://github.com/Gemoed/oops"
     releasesURL = "https://github.com/Gemoed/oops/releases"
@@ -65,6 +65,6 @@ disableKinds = ["taxonomy", "term", "RSS"]
         weight = 30
     [[menu.main]]
         identifier = "download"
-        name = "Download Alpha"
+        name = "Download"
         url = "https://github.com/Gemoed/oops/releases"
         weight = 40

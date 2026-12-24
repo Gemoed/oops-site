@@ -2,14 +2,9 @@
 <header class="oops-header">
     <nav class="oops-nav" aria-label="Primary">
         <ul class="oops-nav-links oops-nav-links--left">
-            {{- range site.Menus.main }}
-            {{- if not (in (slice "download") .Identifier) }}
-            {{- $external := findRE "://" .URL }}
             <li>
-                <a href="{{ .URL | absLangURL }}"{{ if $external }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Name }}{{ if $external }}&nbsp;<span aria-hidden="true">↗</span><span class="oops-sr-only"> (opens in a new tab)</span>{{ end }}</a>
+                <a href="{{ site.Params.repoURL }}" target="_blank" rel="noopener noreferrer">GitHub&nbsp;<span aria-hidden="true">↗</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
             </li>
-            {{- end }}
-            {{- end }}
         </ul>
         <a class="oops-brand" href="{{ site.Home.RelPermalink }}" accesskey="h" title="Oops (Alt + H)">
             {{- partial "oops_mark.html" . -}}
@@ -34,7 +29,7 @@
                 </svg>
             </button>
             {{- end }}
-            <a class="oops-nav-cta" href="{{ site.Params.releasesURL }}" target="_blank" rel="noopener noreferrer">Download Alpha <span aria-hidden="true">↓</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
+            <a class="oops-nav-cta" href="{{ site.Params.releasesURL }}" target="_blank" rel="noopener noreferrer">Download <span aria-hidden="true">↓</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
         </div>
     </nav>
 </header>
