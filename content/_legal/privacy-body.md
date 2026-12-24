@@ -1,6 +1,6 @@
 <p class="oops-legal-meta"><strong>Effective Date:</strong> December 21, 2026 · <strong>Last Updated:</strong> December 21, 2026<br><strong>Operator:</strong> Oops Project (by Gemoed) · <strong>Contact:</strong> <a href="mailto:oopsbrowser@proton.me">oopsbrowser@proton.me</a></p>
 
-This Privacy Policy explains what the Oops Android browser and the Oops website at `https://gemoed.github.io/oops/` do with information. It is written in plain English so you can see exactly where your data stays and when a request leaves your device.
+This Privacy Policy explains what the Oops Android browser and the Oops website at `https://gemoed.github.io/oops-site/` do with information. It is written in plain English so you can see exactly where your data stays and when a request leaves your device.
 
 ## 1. Privacy at a Glance (Plain-English Summary) {#privacy-summary}
 

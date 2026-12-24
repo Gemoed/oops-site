@@ -1,12 +1,12 @@
 <p class="oops-legal-meta"><strong>Effective Date:</strong> December 21, 2026 · <strong>Last Updated:</strong> December 21, 2026<br><strong>Operator:</strong> Oops Project (by Gemoed) · <strong>Contact:</strong> <a href="mailto:oopsbrowser@proton.me">oopsbrowser@proton.me</a></p>
 
-These Terms of Use govern the Oops website at `https://gemoed.github.io/oops/` and official compiled Oops executables. They are written to be readable and protective; they are not formal legal advice from a licensed attorney.
+These Terms of Use govern the Oops website at `https://gemoed.github.io/oops-site/` and official compiled Oops executables. They are written to be readable and protective; they are not formal legal advice from a licensed attorney.
 
 ## 1. Introduction, Scope & Acceptance {#terms-scope}
 
 These Terms form an agreement between you and **Oops Project (by Gemoed)** ("Oops Project", "we", or "us") covering:
 
-- The Oops website located at `https://gemoed.github.io/oops/` (the "Website"); and
+- The Oops website located at `https://gemoed.github.io/oops-site/` (the "Website"); and
 - Official compiled Oops application executables distributed by Oops Project, including alpha builds offered through [GitHub Releases](https://github.com/Gemoed/oops/releases) (the "Software").
 
 By accessing the Website, downloading, installing, or using the Software, you agree to these Terms. If you do not agree, do not use the Website or the Software. These Terms do not limit or replace the rights granted to you under the open-source licenses that apply to the Software's source code.
