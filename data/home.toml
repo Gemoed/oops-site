@@ -3,7 +3,7 @@ eyebrow = "Oops Alpha · Android 8.0+"
 headlineLead = "The browser that"
 headlineRest = "keeps to"
 headlineAccent = "itself."
-subheadline = "A free, open-source Android browser with zero accounts, zero tracking, and the essentials built in."
+subheadline = "A free, open-source Android browser with zero accounts, zero tracking, and ad blocking built in."
 primaryCtaLabel = "Download Alpha"
 primaryCtaUrl = "https://github.com/Gemoed/oops/releases"
 secondaryCtaLabel = "View source"
@@ -23,7 +23,7 @@ note = "No analytics or crash SDKs"
 [[stats]]
 value = "0"
 label = "Ads"
-note = "Nothing to sell you"
+note = "No ad network in the app"
 
 [[stats]]
 value = "100%"
@@ -33,7 +33,7 @@ note = "Local-only browsing data"
 [[highlights]]
 tag = "PRIVACY"
 title = "Zero tracking"
-summary = "No accounts, analytics, crash SDKs, or ad network. What you read stays between you and the page."
+summary = "No accounts, analytics, crash SDKs, or ad network. Pages load straight from the sites you visit."
 accent = "cobalt"
 pattern = "dots"
 glyph = "Ø"
@@ -50,8 +50,8 @@ plateNote = "Room + DataStore / on-device"
 
 [[highlights]]
 tag = "BLOCKING"
-title = "Ads leave early"
-summary = "uBlock Origin ships in the build, filtering noisy ads and trackers before they settle into the page."
+title = "Ads don't load"
+summary = "uBlock Origin is included in the build. It blocks ads and trackers before they appear on the page."
 accent = "paper"
 pattern = "lines"
 glyph = "//"
@@ -59,8 +59,8 @@ plateNote = "uBlock Origin / included"
 
 [[highlights]]
 tag = "READING"
-title = "Easy on the eyes"
-summary = "Dark Reader is built in and follows your reading, so late-night pages stay comfortable without extensions."
+title = "Dark mode built in"
+summary = "Dark Reader is included and darkens pages for comfortable night reading, with no extension to install."
 accent = "lavender"
 pattern = "rings"
 glyph = "☼"
@@ -77,8 +77,8 @@ plateNote = "GeckoView / Android"
 
 [[highlights]]
 tag = "SOURCE"
-title = "Open all the way"
-summary = "Apache 2.0 source code. Read it, build it, check every claim. No mystery binaries and no lock-in."
+title = "Full source on GitHub"
+summary = "The source is published under Apache 2.0. Read it, build it, or check any claim on this page. No hidden binaries."
 accent = "paper"
 pattern = "dots"
 glyph = "{ }"
@@ -86,8 +86,8 @@ plateNote = "Apache 2.0 / Gemoed/oops"
 
 [showcase.builtIn]
 kicker = "[02] — Built in"
-title = "Not an add-on. Already on."
-summary = "Oops starts with its defenses raised. Ad blocking, dark reading, HTTPS-Only, and private tabs are part of the build — no extension store, no setup ritual."
+title = "Protection is built in."
+summary = "Ad blocking, dark reading, HTTPS-Only, and private tabs ship in the build. There is no extension store to visit and no add-ons to install."
 panelNote = "Protection panel · illustrative"
 
 [[showcase.builtIn.toggles]]
@@ -107,18 +107,18 @@ label = "Private screenshots"
 value = "BLOCK"
 
 [[showcase.builtIn.points]]
-text = "uBlock Origin filters ads, trackers, and cosmetic noise."
+text = "uBlock Origin blocks ads, trackers, and other page clutter."
 
 [[showcase.builtIn.points]]
-text = "Dark Reader adapts pages to your reading comfort."
+text = "Dark Reader darkens pages for comfortable night reading."
 
 [[showcase.builtIn.points]]
 text = "HTTPS-Only upgrades connections before a page loads."
 
 [showcase.privateTab]
 kicker = "[03] — Private mode"
-title = "One tab. No trail."
-summary = "Private tabs keep cookies, storage, and history isolated from your normal browsing. If someone tries to capture the screen in private mode, Oops shows a local warning using Android's screen-capture signal. Nothing is uploaded or stored."
+title = "One tab. No history."
+summary = "Private tabs keep cookies, storage, and history isolated from your normal browsing. If a screen capture starts in a private tab, Oops shows a local warning using Android's screen-capture signal. Nothing is uploaded or stored."
 panelNote = "Private tab · local warning"
 
 [[showcase.privateTab.badges]]
@@ -133,7 +133,7 @@ text = "Local screenshot warning"
 [compatibility]
 kicker = "[04] — Alpha build"
 title = "Get the alpha."
-lead = "Oops is in active pre-release. Sideload the APK from GitHub Releases; there is no store account and no waiting list."
+lead = "Oops is in active pre-release. Download the APK from GitHub Releases and sideload it; there is no store account and no waiting list."
 requirements = [
     "Android 8.0 or newer (minSdk 26)",
     "arm64-v8a devices (64-bit ARM)",
