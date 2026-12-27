@@ -1,29 +1,224 @@
 {{- define "main" }}
-{{- $home := hugo.Data.home }}
-<div class="oops-home">
-    <section class="oops-hero" aria-labelledby="oops-hero-title">
-        <div class="oops-container oops-hero-inner">
-            <h1 class="oops-hero-title" id="oops-hero-title">{{ $home.hero.title }}</h1>
-            <p class="oops-hero-sub">{{ $home.hero.subheadline }}</p>
-            <div class="oops-hero-actions">
-                <a class="oops-btn oops-btn--paper" href="{{ $home.hero.primaryCtaUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.hero.primaryCtaLabel }} <span aria-hidden="true">↓</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
-                <a class="oops-text-link oops-text-link--light" href="{{ $home.hero.secondaryCtaUrl }}" target="_blank" rel="noopener noreferrer">{{ $home.hero.secondaryCtaLabel }} <span aria-hidden="true">↗</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
-            </div>
+{{- $releases := site.Params.releasesURL }}
+{{- $repo := site.Params.repoURL }}
+<main id="main">
+    <article class="essay" aria-labelledby="essay-title">
+        <div class="essay-mark">{{ partial "oops_mark.html" . }}</div>
+        <h1 id="essay-title">Another browser? <em>Oops.</em></h1>
+        <p>Because what your phone was really missing was a browser built by one guy who got tired of closing the same cookie banner for the fourth time today. Half the web feels like walking into a mall where three guys try to spray cologne on you before you find the stairs. Oops tells them you're just browsing.</p>
+        <p>The ads vanish before they show up. Blinding white sites finally get a dark mode, whether they believe in sleep or not. The bar sits at the bottom where your thumb already lives, and your tabs look like the actual pages inside them. No account. No news feed. No glowing button begging to summarize an article you haven't even bothered to read yet.</p>
+        <p>Look, it's an alpha. That's why it's called <em>Oops</em> and not <em>Apex Horizon Pro Max Ultra</em>. Things break. Buttons wander off. Sometimes it trips over its own shoelaces. If you need a finished product, you already know where the big ones live. If you don't mind riding shotgun while the paint is still wet, grab a seat.</p>
+        <p>It won't ask who you are, won't follow you around the web, and won't pitch you a subscription to your own phone. It opens websites, clears out the junk, and lets you get on with your day.</p>
+        <p class="sign">— Amit</p>
+    </article>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Fair questions</h2>
+        <div class="faq-list">
+            <details>
+                <summary><span>Is this just Firefox or Chrome wearing a fake mustache?</span></summary>
+                <div class="faq-panel">
+                    <div class="faq-answer">
+                        <p>Chrome runs on Google's engine. Firefox runs on Mozilla's. Oops borrows the same underlying engine family as Firefox so websites actually work, then throws away the rest and builds its own Android browser around your thumb. It isn't made by Mozilla or Google — nobody at either office approved this.</p>
+                    </div>
+                </div>
+            </details>
+            <details>
+                <summary><span>Does it actually kill ads and those “we care about your privacy” pop-ups?</span></summary>
+                <div class="faq-panel">
+                    <div class="faq-answer">
+                        <p>Yes. Out of the box, no setup ceremony required. Ad blocking is on from the first tap (powered by uBlock Origin under the hood), trackers get ignored, cookie banners get told no on your behalf, and blinding white websites get darkened with Dark Reader. If a page acts weird, you can dial any of it back in Settings.</p>
+                    </div>
+                </div>
+            </details>
+            <details>
+                <summary><span>Will it hijack my phone and kick out my current browser?</span></summary>
+                <div class="faq-panel">
+                    <div class="faq-answer">
+                        <p>No. It doesn't crash the wedding. It sits quietly next to whatever you already use, and only becomes your default if you go out of your way to make it one.</p>
+                    </div>
+                </div>
+            </details>
+            <details>
+                <summary><span>Will my tabs, bookmarks, and passwords follow me around?</span></summary>
+                <div class="faq-panel">
+                    <div class="faq-answer">
+                        <p>Nope. There's no account to sign into and no cloud vault waiting for your life story. Everything stays right on your phone. Great for privacy, slightly tragic if you drop it in a pool — uninstalling wipes the slate clean.</p>
+                    </div>
+                </div>
+            </details>
+            <details>
+                <summary><span>Can I pick my own search engine?</span></summary>
+                <div class="faq-panel">
+                    <div class="faq-answer">
+                        <p>Obviously. Google, DuckDuckGo, Kagi, Brave, or whatever search URL you want to paste in yourself. Nobody's trapping you in a search deal nobody asked for.</p>
+                    </div>
+                </div>
+            </details>
+            <details>
+                <summary><span>Okay, it's free. Where's the creepy catch?</span></summary>
+                <div class="faq-panel">
+                    <div class="faq-answer">
+                        <p>No ads, no paid tier, no “upgrade to unlock your own history.” The catch is honesty: it's an early alpha. Some corners aren't sanded down yet, and occasionally a page will make a funny face at you. That's the whole deal.</p>
+                    </div>
+                </div>
+            </details>
+            <details>
+                <summary><span>Something broke. Where do I yell about it?</span></summary>
+                <div class="faq-panel">
+                    <div class="faq-answer">
+                        <p>Open an issue on <a href="{{ site.Params.issuesURL }}" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a> or email <a href="mailto:{{ site.Params.contactEmail }}">{{ site.Params.contactEmail }}</a>. Tell us what you tapped, what blew up, and what you expected to happen. Just leave your passwords and private links out of public issues — the internet remembers everything.</p>
+                    </div>
+                </div>
+            </details>
+            <details>
+                <summary><span>Seriously, why “Oops”?</span></summary>
+                <div class="faq-panel">
+                    <div class="faq-answer">
+                        <p>Would you rather hear the bad news from a crash pop-up or right on the app icon?</p>
+                    </div>
+                </div>
+            </details>
         </div>
     </section>
 
-    <section class="oops-section oops-features" id="features" aria-labelledby="oops-features-title">
-        <div class="oops-container">
-            <h2 class="oops-display" id="oops-features-title">Features</h2>
-            <ul class="oops-feature-list">
-                {{- range $home.features }}
-                <li class="oops-feature">
-                    <h3 class="oops-feature-title">{{ .title }}</h3>
-                    <p class="oops-feature-copy">{{ .summary }}</p>
-                </li>
-                {{- end }}
-            </ul>
+    <section class="start" id="download" aria-labelledby="start-title">
+        <h2 class="sr-only" id="start-title">Download Oops</h2>
+        <p>Installs alongside your current browser. Give it a spin on Android.</p>
+        <div class="actions">
+            <a class="btn btn-primary" id="download-apk" href="{{ $releases }}" data-releases="{{ $releases }}" data-api="{{ site.Params.apkAPI }}">Download app</a>
+            <a class="btn" href="{{ $repo }}" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
         </div>
     </section>
-</div>
+</main>
+
+<script>
+(() => {
+    // Light the paragraph you are reading; everything stays lit without JS.
+    const essay = document.querySelector(".essay");
+    const start = document.querySelector(".start");
+    if (essay && start) {
+        const parts = [...essay.querySelectorAll("h1, p"), start];
+        let queued = false;
+        const light = () => {
+            queued = false;
+            const middle = innerHeight * 0.46;
+            const distance = (part) => {
+                const { top, bottom } = part.getBoundingClientRect();
+                return Math.max(top - middle, middle - bottom, 0);
+            };
+            const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+            const read = atEnd ? start : parts.reduce((a, b) => (distance(b) < distance(a) ? b : a));
+            for (const part of parts) {
+                part.classList.toggle("lit", part === read || (part === parts[0] && scrollY < 40));
+            }
+        };
+        const requestLight = () => {
+            if (queued) return;
+            queued = true;
+            requestAnimationFrame(light);
+        };
+        addEventListener("scroll", requestLight, { passive: true });
+        addEventListener("resize", requestLight);
+        light();
+    }
+
+    // Smooth single-open accordion for FAQ items; native <details> still works without JS.
+    const faqItems = [...document.querySelectorAll("#faq details")];
+    if (faqItems.length) {
+        const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+        const closeTimers = new WeakMap();
+        const clearTimer = (item) => {
+            const id = closeTimers.get(item);
+            if (id) {
+                clearTimeout(id);
+                closeTimers.delete(item);
+            }
+        };
+        const openItem = (item) => {
+            clearTimer(item);
+            item.open = true;
+            if (reduceMotion.matches) {
+                item.classList.add("is-open");
+                return;
+            }
+            const panel = item.querySelector(".faq-panel");
+            if (panel) panel.getBoundingClientRect(); // commit closed frame before transitioning
+            item.classList.add("is-open");
+        };
+        const closeItem = (item) => {
+            clearTimer(item);
+            item.classList.remove("is-open");
+            if (reduceMotion.matches || !item.open) {
+                item.open = false;
+                return;
+            }
+            const id = setTimeout(() => {
+                closeTimers.delete(item);
+                if (!item.classList.contains("is-open")) {
+                    item.open = false;
+                }
+            }, 340);
+            closeTimers.set(item, id);
+        };
+        for (const item of faqItems) {
+            if (item.open) item.classList.add("is-open");
+            const summary = item.querySelector("summary");
+            if (!summary) continue;
+            summary.addEventListener("click", (event) => {
+                event.preventDefault();
+                if (item.classList.contains("is-open")) {
+                    closeItem(item);
+                    return;
+                }
+                for (const other of faqItems) {
+                    if (other !== item && (other.open || other.classList.contains("is-open"))) {
+                        closeItem(other);
+                    }
+                }
+                openItem(item);
+            });
+        }
+    }
+
+    // Point the button straight at the newest APK in GitHub Releases.
+    const btn = document.getElementById("download-apk");
+    if (!btn) return;
+    const releasesPage = btn.dataset.releases;
+    let latest = null;
+    const pending = fetch(btn.dataset.api, { headers: { Accept: "application/vnd.github+json" } })
+        .then((response) => {
+            if (!response.ok) throw new Error("GitHub API returned " + response.status);
+            return response.json();
+        })
+        .then((releases) => {
+            if (!Array.isArray(releases)) throw new Error("Unexpected GitHub response");
+            for (const release of releases) {
+                if (!release || release.draft) continue;
+                const assets = Array.isArray(release.assets) ? release.assets : [];
+                const apk = assets.find((asset) =>
+                    asset && typeof asset.name === "string" && asset.name.toLowerCase().endsWith(".apk") &&
+                    typeof asset.browser_download_url === "string"
+                );
+                if (apk) {
+                    latest = apk.browser_download_url;
+                    btn.href = latest;
+                    return;
+                }
+            }
+            throw new Error("No APK asset found");
+        })
+        .catch(() => {
+            btn.href = releasesPage;
+        });
+
+    btn.addEventListener("click", (event) => {
+        if (latest) return; // href already points straight at the APK
+        event.preventDefault();
+        pending.then(() => {
+            location.href = latest || releasesPage;
+        });
+    });
+})();
+</script>
 {{- end }}

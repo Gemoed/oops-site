@@ -1,114 +1,125 @@
-<p class="oops-legal-meta"><strong>Effective Date:</strong> December 21, 2026 · <strong>Last Updated:</strong> December 21, 2026<br><strong>Operator:</strong> Oops Project (by Gemoed) · <strong>Contact:</strong> <a href="mailto:oopsbrowser@proton.me">oopsbrowser@proton.me</a></p>
+<p class="oops-legal-meta"><strong>Effective Date:</strong> December 21, 2026 · <strong>Last Updated:</strong> December 27, 2026<br><strong>Contact:</strong> <a href="mailto:oopsbrowser@proton.me">oopsbrowser@proton.me</a></p>
 
-This Privacy Policy explains what the Oops Android browser and the Oops website at `https://gemoed.github.io/oops-site/` do with information. It is written in plain English so you can see exactly where your data stays and when a request leaves your device.
+Most privacy policies are written to make you stop reading by paragraph two. This one isn't. Below is a straight answer on what Oops keeps on your phone, what leaves it, and where you can shut things off. It covers both the Oops Android browser and the website at `https://oops-browser.github.io/oops-site/`.
 
-## 1. Privacy at a Glance (Plain-English Summary) {#privacy-summary}
+## 1. The Short Version {#privacy-summary}
 
-- **No accounts.** Oops has no sign-up, login, profile, or subscription.
-- **No tracking.** Oops does not include analytics, telemetry, crash-reporting SDKs, advertising SDKs, or behavioral profiling.
-- **No ads.** Oops serves no advertising and does not sell or share personal information.
-- **Local-only browsing data.** Tabs, history, bookmarks, preferences, and downloads are stored on your device, not in a server database controlled by Oops Project.
-- **Direct connections.** When you visit a site, run a search, or update bundled extensions, your device connects directly to the relevant destination. Oops Project does not proxy your browsing.
-- **Cloud backup is off by default.** Android cloud backup and device-to-device transfer are disabled for Oops app data.
+- **No accounts.** No sign-up, login, profile, or subscription.
+- **No ads, no profiling, no selling your data.** Oops does not run ad networks, third-party analytics SDKs, or behavioral trackers, and does not sell or share personal information.
+- **Your browsing stays on your phone.** Open tabs, history, bookmarks, settings, and downloads live in app-private storage on your device — not on our servers.
+- **Cloud backup is off.** Android cloud backup and device-to-device transfer are disabled by default for Oops.
+- **You talk directly to the web.** Oops is not a VPN or proxy. Websites and search engines see requests directly from your device.
+- **Minimal anonymous app stats (release builds only).** Official release builds send six narrow types of anonymous technical and usage counts by default so we know if the app is crashing or breaking. You can turn that off in Settings (Section 5).
 
-## 2. Information We Do Not Collect or Sell {#privacy-no-collection}
+## 2. What We Don't Collect {#privacy-no-collection}
 
-Oops Project does not collect, store, or sell personal information about how you browse. In particular:
+Because there are no accounts and no central browsing vault, we don't have your browsing life sitting in a database somewhere. Specifically:
 
-- We do not build behavioral profiles or track activity across other apps or websites.
-- We do not serve cross-context targeted advertising and do not sell or share personal information to data brokers or advertisers.
-- We do not embed analytics, telemetry, crash-reporting SDKs, or advertising SDKs in the Oops Android app.
-- We do not place cookies, analytics beacons, tracking pixels, or third-party tracking scripts on the Oops website.
-- We do not require an email address, phone number, or account to download or use Oops.
+- No browsing history, visited URLs, page titles, or search queries.
+- No cross-site behavioral profiles or tracking across other apps.
+- No targeted ads and no data-broker sharing or sales.
+- No third-party analytics, advertising, or crash-reporting SDKs inside the app.
+- No cookies, analytics scripts, tracking pixels, or third-party trackers on this website.
+- No email, phone number, or account required to download or use Oops.
 
-Because Oops Project operates no user accounts and no central browsing database, the maintainers do not hold your browsing history or other local app data.
+## 3. What Stays on Your Phone {#privacy-local-storage}
 
-## 3. Data Stored Locally on Your Device {#privacy-local-storage}
-
-Oops stores the information needed to run a browser directly on your Android device, including:
+Everything Oops needs to behave like a browser is stored locally in the app's private storage on your Android device:
 
 - Open tabs and tab previews
-- Browsing history
+- Browsing history and recent searches
 - Bookmarks and archived tabs
-- Recent searches
 - Downloads and download records
-- App preferences and settings
-- Site permissions you grant (for example, camera, microphone, or location for a specific site)
-- Extension state for the bundled extensions
+- Preferences and settings
+- Per-site permissions you grant (like camera, microphone, or location)
+- State for the built-in extensions (uBlock Origin and Dark Reader)
 
-This information stays in the app's private on-device storage. **Android cloud backup and device transfer are disabled by default** for Oops app data, so Oops does not copy your browsing data to Google cloud backup or transfer it to another device through Android backup services.
+**Android cloud backup and device transfer are turned off by default**, so Oops does not copy this data into Google cloud backups or transfer it to another phone through Android backup services.
 
-## 4. Network Requests Triggered Directly From Your Device {#privacy-network}
+## 4. Connections Your Phone Makes Directly {#privacy-network}
 
-Oops is a browser, so it must send network requests to load the pages and services you choose to use. These requests come directly from your device, not through Oops Project servers.
+A browser still has to talk to the internet to load pages. Those requests go straight from your device to the destination — not through our servers.
 
-| Destination | What is sent | Why |
+| Where it goes | What gets sent | Why |
 | --- | --- | --- |
-| Websites you choose to visit | Standard HTTP/HTTPS request data such as your IP address, requested URL, and browser headers | To load the pages, scripts, styles, and media you request |
-| Your selected search provider | Your search query and standard request metadata | To return search results when you search or request live suggestions. Oops supports Google, DuckDuckGo, Kagi, Brave, or a custom search URL you enter |
-| Remote `!bang` shortcut catalog (`https://services.helium.imput.net/bangs.json`) | A standard anonymous network request to fetch the shortcut catalog; Oops does not attach an account identifier | To keep remote `!bang` shortcuts available. Oops Project does not operate this catalog |
-| Favicons and page assets | Requests to the websites you visit and their asset hosts | To display site icons, images, and other page resources |
-| Bundled extension filter lists and updates | Standard network requests to the update locations configured for uBlock Origin and Dark Reader | To fetch ad-blocking filter lists, cosmetic rules, and dark-mode updates |
+| Websites you visit | Standard web request details like your IP address, requested URL, and browser headers | To load the pages, images, scripts, and media you asked for |
+| Your chosen search engine | Your search query and standard request details | To fetch search results and live suggestions from Google, DuckDuckGo, Kagi, Brave, or whichever custom URL you set |
+| Shortcut (`!bang`) catalog (`https://services.helium.imput.net/bangs.json`) | A plain, anonymous request with no account identifier | To keep `!bang` shortcuts up to date (not hosted or run by us) |
+| Favicons and page resources | Requests to the sites you visit and their hosts | To show site icons, styles, and media |
+| Built-in extension updates and filter lists | Standard update requests configured by uBlock Origin and Dark Reader | To keep ad-blocking lists and dark-mode rules current |
+| GitHub Releases (signed stable builds only) | Standard HTTPS request checking for a newer official release | To check for app updates. Alpha builds do not auto-update from prereleases |
 
-Each third-party destination (a website, search provider, the `!bang` catalog host, or an extension update host) handles requests under its own privacy policy. Oops Project does not control those services and does not receive a copy of your browsing through them.
+Each outside service handles those requests under its own privacy policy. We don't run those services, can't control what they do, and don't receive a copy of your browsing from them.
 
-## 5. Optional Device Permissions & OS Integrations {#privacy-permissions}
+## 5. Anonymous Usage & Technical Data (Release Builds) {#privacy-telemetry}
 
-Oops requests Android permissions only when a feature or website needs them. You can decline or revoke permissions in Android settings, and site-specific prompts can be denied per site.
+Like Firefox, official **release** builds of Oops (including GitHub Releases alpha builds) send a small set of anonymous technical and usage counts by default so we can spot crashes and tell whether features actually work. Debug and benchmark builds never send them.
 
-- **Camera:** requested when a website asks for camera access, such as for a QR scanner or file upload; only granted per site and when you approve the prompt.
-- **Microphone:** requested when a website asks for audio input or when you use voice search; only granted per site and when you approve the prompt.
-- **Location:** requested when a website asks for location; only granted per site and when you approve the prompt.
-- **Notifications:** requested only when you enable downloads or other features that show progress notifications.
-- **Clipboard:** read or written only after a user-initiated action, such as copying a link or pasting into the address bar.
-- **Voice Search:** voice input is delegated to the Android operating system's speech recognizer and is handled under the policy of your device's speech provider.
-- **Private-Mode Screenshot Detection:** Oops uses Android's `DETECT_SCREEN_CAPTURE` callback strictly to show a local warning when a screenshot is taken in private mode. No screenshot image is uploaded or stored by Oops Project.
+- **What is sent:** only six fixed event types:
+  - `app_launched` (whether the last session ended cleanly or not)
+  - `perf_launch` (how long the app took to draw its first screen)
+  - `app_crashed` (how long a session ran before ending unexpectedly)
+  - `app_background_evicted` (how long a backgrounded session lasted before Android closed it)
+  - `telemetry_preference_toggled` (only when you switch this setting *on*, and whether from Settings or onboarding)
+  - `usage_counts` (daily totals for a fixed list of basic actions such as tabs opened, searches submitted — counts only, never the text — downloads saved/failed/cancelled, archive or find-in-page opened, clearing browsing data, pull-to-refresh timeouts, finishing onboarding, skipped favicons, which settings pane was opened, and which protection toggle was changed — never the value you picked)
+- **What travels with each event:** a random per-install ID (not tied to you or your phone hardware), a random per-launch session ID, a unique event ID, app version and build number, Android version, and an environment label (`dev`, `test`, or `production`).
+- **What is never sent:** URLs, domains, page titles, search or autocomplete text, browsing history, bookmarks, clipboard contents, forms, passwords, downloaded file names or paths, site permissions, account info, advertising IDs, hardware serials, location, or **anything** from private tabs.
+- **Where it goes and how long it stays:** events go over HTTPS directly to an insert-only Supabase table. The key shipped with the app can only insert schema-checked rows — it cannot read, edit, or delete data. IP addresses are not stored in the event rows, though like any request sent over the internet, network metadata (such as your IP address) passes through hosting infrastructure during delivery. Raw event rows are automatically purged after **180 days**.
+- **How to turn it off:** open **Settings → Privacy & security → Data collection → Usage and technical data** and toggle it off. That clears any queued events immediately, stops future collection and uploads, and sends nothing when you flip it off. Clearing app data or reinstalling resets the setting back to its default and creates a new random install ID.
 
-## 6. This Website & Static Hosting {#privacy-website}
+## 6. Optional Phone Permissions {#privacy-permissions}
 
-The Oops website is a static site hosted on GitHub Pages. Oops Project does not add cookies, tracking scripts, analytics beacons, external web-font CDNs, or third-party embeds to this website. Your browser loads pages and styles directly from the `gemoed.github.io` site, and a light/dark theme preference may be saved in your browser's `localStorage` only when you use the theme toggle.
+Oops only asks for Android permissions when a feature or website needs them. You can deny or revoke them anytime in Android settings, and site prompts stay per site.
 
-GitHub Pages, as the hosting provider, may process standard server access logs such as IP addresses, request timestamps, and user-agent strings to operate and secure the service. Those logs are governed by GitHub's privacy statement: [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+- **Camera, Microphone, Location:** only asked when a website requests access (or when you tap voice search for the microphone), and only granted if you approve it.
+- **Notifications:** used when downloads or similar features need to show progress.
+- **Clipboard:** read or written only when you actually copy or paste.
+- **Voice search:** handed off to your phone's built-in speech recognizer, under that provider's own privacy policy.
+- **Private-mode screenshot alert:** Oops uses Android's screenshot-detection hook strictly to show a local warning inside private tabs. No screenshot image is captured, saved, or sent anywhere.
 
-## 7. Direct Communications {#privacy-communications}
+## 7. This Website {#privacy-website}
 
-If you email `oopsbrowser@proton.me`, Oops Project uses your email address and the contents of your message only to respond to you and resolve your request. Please do not send passwords, sensitive personal data, or private browsing URLs unless they are strictly needed for your request.
+This site is plain static HTML hosted on GitHub Pages. It sets no cookies, loads no external font CDNs, embeds no third-party widgets, runs no analytics, and does not write to `localStorage` or `sessionStorage`.
 
-If you open a public GitHub Issue, your GitHub username and issue content are public. **Never post passwords, authentication tokens, sensitive personal data, or private URLs in public GitHub Issues.**
+When the home page loads, your browser makes one public request to `api.github.com` so the **Download app** button points straight at the newest APK. That request goes directly to GitHub with standard request metadata (like your IP address and browser headers). We add no identifier to it and don't see it. If it fails, the button falls back to the GitHub Releases page.
 
-## 8. Data Retention, Deletion & Privacy Rights {#privacy-rights}
+GitHub Pages may log standard server access details (such as IP addresses, timestamps, and user agents) to keep the site running and secure. Those logs fall under the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-Oops Project operates no central database and no user accounts, so the maintainers hold no browsing data to access, export, or erase.
+## 8. Emails & Public Bug Reports {#privacy-communications}
 
-- **Local app data:** To delete everything Oops stores on your device, use **Clear browsing data** in the app or uninstall Oops. Uninstalling removes the app's private local data, subject to Android's own backup settings. Because cloud backup is disabled by default, Oops Project does not keep a copy.
-- **Email correspondence:** You may request deletion of email correspondence at any time by writing to `oopsbrowser@proton.me`. We will delete correspondence that is no longer needed to handle your request or meet a legal obligation.
-- **Privacy rights:** Depending on where you live, you may have rights to access, correct, delete, restrict, or object to processing of your personal information, and to appeal or complain to a local authority. Because Oops Project does not maintain accounts or central personal data, there is generally no stored profile for us to retrieve; the most direct way to exercise control over local browsing data is to clear it in the app or uninstall Oops. You can still contact us with any privacy question or request.
+If you email [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me), we use your address and message only to reply and help sort out whatever you wrote about. Proton hosts that inbox.
 
-## 9. Do Not Track & Global Privacy Signals {#privacy-dnt}
+If you open an issue on GitHub, your username and everything you post are public. **Please don't put passwords, tokens, sensitive personal details, or private URLs in public issues.**
 
-Oops does not track you and does not sell or share your personal information, regardless of whether your browser or device sends a Do Not Track signal or another global privacy preference.
+## 9. Retention, Deletion & Your Rights {#privacy-rights}
 
-## 10. Children's Privacy {#privacy-children}
+We don't run accounts or hold your browsing history, so there is no profile sitting on a server waiting to be exported or wiped.
 
-Oops is not directed at children under 13, or under 18 where a higher local minimum-age threshold applies (including under India's data-protection framework). Oops has no account registration and does not knowingly collect personal information from children. If you believe a child has sent personal information to `oopsbrowser@proton.me`, contact us so we can delete it.
+- **On your phone:** use **Clear browsing data** in Oops or simply uninstall the app. That removes its local data permanently, and because cloud backup is off by default, we don't have a copy.
+- **Anonymous app stats:** raw event rows are automatically deleted after 180 days. Because install IDs are random and unlinked to your name or email, we can't pick out a specific person's rows to export or delete individually — turning off the toggle stops sending new ones immediately.
+- **Emails:** write to [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me) if you'd like past email correspondence deleted. We'll remove anything we no longer need to handle your request or meet a legal obligation.
+- **Your privacy rights:** depending on where you live, laws may give you rights to access, correct, delete, restrict, or object to how personal information is handled, or to contact your local data-protection authority. You can always email us with questions or requests and we'll respond honestly about what we do (and mostly don't) hold.
 
-## 11. Security & Limitations {#privacy-security}
+## 10. Do Not Track & Global Privacy Signals {#privacy-dnt}
 
-Oops includes privacy and security features such as HTTPS-Only mode, tracking protection, private-mode tab isolation, optional private screenshot blocking, Android's app sandbox, and disabled Android cloud backups. We also limit what the app stores and avoid third-party tracking SDKs.
+We don't track you across the web and don't sell or share your personal information — whether or not your device sends a Do Not Track or Global Privacy Control signal.
 
-No software or internet transmission can guarantee 100% security. Websites you visit, your device operating system, your network, and third-party services can have their own vulnerabilities. Keep your Android device updated, use a screen lock, and be cautious about entering sensitive information into websites you do not trust.
+## 11. Children's Privacy {#privacy-children}
 
-## 12. International Transfers {#privacy-international}
+Oops isn't aimed at children under 13, or under 18 where local law sets a higher threshold (including India). There are no accounts, and we don't knowingly collect personal information from children. If a child has emailed personal information to [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me), let us know and we'll delete it.
 
-Oops Project does not maintain a central service that transfers your browsing data internationally. This section applies to:
+## 12. Security & Honest Limits {#privacy-security}
 
-- **Direct third-party services** you visit or select, such as websites, search providers, the `!bang` catalog host, and extension update hosts, which process requests under their own policies and in their own locations.
-- **Email correspondence** you send to `oopsbrowser@proton.me`, which is encrypted and hosted by Proton and may be processed in the locations where Proton operates.
+Oops ships with practical protections turned on by default — upgraded HTTPS connections where supported, tracking protection, isolated private tabs, optional private screenshot blocking, Android's app sandbox, disabled cloud backups, and no third-party tracking SDKs.
 
-## 13. Updates & Contact {#privacy-updates}
+That said, no browser or internet connection is 100% immune to risk. Websites you visit, your network, and your phone's operating system all carry their own risks. Keep your phone updated, use a screen lock, and be careful what you type into sites you don't trust.
 
-We may update this Privacy Policy to reflect changes to Oops or applicable law. When we do, we will publish the revised policy on this page and update the **Last Updated** date above. Continued use of Oops or this website after an update means the revised policy applies to future activity.
+## 13. International Transfers {#privacy-international}
 
-### Contact {#privacy-contact}
+We don't run a central browsing server that moves your history around the world. Outside services you choose to use (websites, search engines, the `!bang` catalog, extension update hosts, and GitHub) operate wherever their servers live under their own policies. Email sent to [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me) is handled by Proton where Proton operates, and anonymous technical event rows described in Section 5 may be stored on Supabase infrastructure outside your country.
 
-Questions, privacy requests, and deletion requests can be sent to [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me). Oops Project is operated by Gemoed and its source code is available at [https://github.com/Gemoed/oops](https://github.com/Gemoed/oops).
+## 14. Updates & Contact {#privacy-updates}
+
+If Oops changes in a way that affects privacy, or the law changes, we'll update this page and bump the **Last Updated** date at the top. Continuing to use Oops or this website after an update means the revised policy applies going forward.
+
+Questions or requests? Email [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me). The source code is open on [GitHub](https://github.com/oops-browser/oops).

@@ -1,46 +1,8 @@
-<footer class="oops-footer">
-    <div class="oops-container oops-footer-top">
-        <div class="oops-footer-intro">
-            <a class="oops-brand oops-brand--footer" href="{{ site.Home.RelPermalink }}">
-                {{- partial "oops_mark.html" . -}}
-                <span class="oops-brand-word">Oops</span>
-            </a>
-            <a class="oops-footer-email" href="mailto:{{ site.Params.contactEmail }}">{{ site.Params.contactEmail }}</a>
-        </div>
-        <nav class="oops-footer-nav" aria-label="Footer">
-            <div class="oops-footer-col">
-                <a href="{{ "privacy/" | relURL }}">Privacy</a>
-                <a href="{{ "terms/" | relURL }}">Terms</a>
-                <a href="{{ site.Params.repoURL }}" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="oops-sr-only"> (opens in a new tab)</span></a>
-            </div>
-        </nav>
-    </div>
-    <div class="oops-footer-wordmark" aria-hidden="true">Oops</div>
-    <div class="oops-container oops-footer-bottom">
-        <p>© 2026 Oops Project (by Gemoed)</p>
-        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
-    </div>
+<footer class="site-footer">
+    <nav aria-label="Footer">
+        <a href="{{ site.Params.repoURL }}" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="{{ "privacy/" | relURL }}">Privacy</a>
+        <a href="{{ "terms/" | relURL }}">Terms</a>
+        <a href="mailto:{{ site.Params.contactEmail }}">Email</a>
+    </nav>
 </footer>
-
-{{- if (not site.Params.disableThemeToggle) }}
-<script>
-    (() => {
-        const toggle = document.getElementById("theme-toggle");
-        if (!toggle) return;
-        const html = document.documentElement;
-        const syncLabel = () => {
-            const next = html.dataset.theme === "dark" ? "light" : "dark";
-            const label = "Switch to " + next + " theme";
-            toggle.setAttribute("aria-label", label);
-            toggle.title = label + " (Alt + T)";
-        };
-        syncLabel();
-        toggle.addEventListener("click", () => {
-            const next = html.dataset.theme === "dark" ? "light" : "dark";
-            html.dataset.theme = next;
-            localStorage.setItem("pref-theme", next);
-            syncLabel();
-        });
-    })();
-</script>
-{{- end }}

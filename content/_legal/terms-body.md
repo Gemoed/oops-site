@@ -1,115 +1,112 @@
-<p class="oops-legal-meta"><strong>Effective Date:</strong> December 21, 2026 · <strong>Last Updated:</strong> December 21, 2026<br><strong>Operator:</strong> Oops Project (by Gemoed) · <strong>Contact:</strong> <a href="mailto:oopsbrowser@proton.me">oopsbrowser@proton.me</a></p>
+<p class="oops-legal-meta"><strong>Effective Date:</strong> December 21, 2026 · <strong>Last Updated:</strong> December 27, 2026<br><strong>Contact:</strong> <a href="mailto:oopsbrowser@proton.me">oopsbrowser@proton.me</a></p>
 
-These Terms of Use govern the Oops website at `https://gemoed.github.io/oops-site/` and official compiled Oops executables. They are written to be readable and protective; they are not formal legal advice from a licensed attorney.
+These Terms cover the Oops website at `https://oops-browser.github.io/oops-site/` and official Oops app builds. They're written so a normal person can actually read them without losing the will to live. They aren't formal legal advice.
 
-## 1. Introduction, Scope & Acceptance {#terms-scope}
+## 1. What These Terms Cover {#terms-scope}
 
-These Terms form an agreement between you and **Oops Project (by Gemoed)** ("Oops Project", "we", or "us") covering:
+By visiting this website or downloading, installing, or using official Oops app builds distributed through [GitHub Releases](https://github.com/oops-browser/oops/releases), you agree to these Terms. If you don't agree, don't use the site or install the app.
 
-- The Oops website located at `https://gemoed.github.io/oops-site/` (the "Website"); and
-- Official compiled Oops application executables distributed by Oops Project, including alpha builds offered through [GitHub Releases](https://github.com/Gemoed/oops/releases) (the "Software").
+Nothing here takes away any rights you get under the open-source licenses that cover the source code.
 
-By accessing the Website, downloading, installing, or using the Software, you agree to these Terms. If you do not agree, do not use the Website or the Software. These Terms do not limit or replace the rights granted to you under the open-source licenses that apply to the Software's source code.
+## 2. Open-Source Code & Brand {#terms-open-source}
 
-## 2. Open-Source Software & Intellectual Property {#terms-open-source}
+Oops's source code is licensed under the **Apache License 2.0**. You can read, modify, and share that source code under the rules of that license.
 
-The Oops source code is licensed under the **Apache License 2.0**. Your rights to use, modify, and redistribute that source code are governed by the Apache License 2.0 and its notices.
+Oops also bundles a few open-source components that keep their own licenses:
 
-The Software bundles third-party components that retain their own licenses and notices, including:
+- **uBlock Origin (modified, GPL-3.0-only):** modified source is at [github.com/oops-browser/oops (ublock_origin)](https://github.com/oops-browser/oops/tree/main/core/browser/src/main/assets/ublock_origin); upstream 1.76.2 is at [github.com/gorhill/uBlock/tree/1.76.2](https://github.com/gorhill/uBlock/tree/1.76.2).
+- **Dark Reader (MIT):** upstream 4.9.136 is at [github.com/darkreader/darkreader/tree/v4.9.136](https://github.com/darkreader/darkreader/tree/v4.9.136).
+- **Mozilla GeckoView and other libraries:** full notices live inside the app under **Settings → About & support → Open source licenses**.
 
-- **uBlock Origin (modified, GPL-3.0-only):** Our modified source is available at [https://github.com/Gemoed/oops/tree/main/core/browser/src/main/assets/ublock_origin](https://github.com/Gemoed/oops/tree/main/core/browser/src/main/assets/ublock_origin), and the corresponding upstream project at version 1.76.2 is available at [https://github.com/gorhill/uBlock/tree/1.76.2](https://github.com/gorhill/uBlock/tree/1.76.2).
-- **Dark Reader (MIT):** Upstream source for the bundled version is available at [https://github.com/darkreader/darkreader/tree/v4.9.136](https://github.com/darkreader/darkreader/tree/v4.9.136).
-- **Mozilla GeckoView and other libraries:** Notices and licenses are listed inside the app under **Settings → About & support → Open source licenses**.
+Open-source licenses cover the code — not the name, logo, or icon. You're welcome to say truthfully that a fork or custom build is *based on* Oops, just don't dress up an unofficial build to look like an official release.
 
-The Oops name, logo, icon, and other branding are owned by Oops Project and its licensors. The open-source licenses do not grant permission to use Oops branding in a way that suggests an unofficial fork or modified build is an official Oops release. You may identify a build truthfully as based on Oops, but you may not pass off an unofficial build as an official Oops executable.
+## 3. It's Alpha Software {#terms-alpha}
 
-## 3. Alpha / Pre-Release Software {#terms-alpha}
+Oops is **alpha / pre-release software**. Expect bugs, crashes, unfinished corners, features moving around, and the occasional update breaking something that worked yesterday. Updates can also pause or stop without warning.
 
-Oops is currently offered as **alpha and pre-release software**. It may contain bugs, crashes, incomplete features, regressions, or breaking changes. Features may change, be removed, or stop being updated without notice.
+Don't rely on Oops for medical, emergency, financial, legal, or safety-critical tasks. Keep your own backups of anything you'd be upset to lose.
 
-Do not rely on Oops for safety-critical, medical, emergency, financial, or mission-critical purposes. Keep backups of anything important before installing updates or changing settings.
+## 4. Free, No Accounts & Your Data {#terms-local-data}
 
-## 4. No Accounts, No Fees & Local Data Responsibility {#terms-local-data}
+Oops is free. No accounts, no subscriptions, no paid tiers, no hidden charges.
 
-Oops is free to use. There are no accounts, subscriptions, in-app purchases, or subscription fees.
+Everything you browse or save in Oops stays locally on your phone, and **Android cloud backup is off by default**. Clearing app data or uninstalling Oops deletes that data permanently. We don't have a copy and can't recover it for you.
 
-The Software stores browsing data locally on your device, and **Android cloud backup is disabled by default**. You are responsible for keeping backups of anything important that you store in or through Oops. Clearing app data or uninstalling the Software permanently removes locally stored data, and Oops Project cannot recover it.
+## 5. Don't Be Awful {#terms-acceptable-use}
 
-## 5. Acceptable Use {#terms-acceptable-use}
+Use Oops like a reasonable human being. Don't use the site or app to:
 
-You agree not to use the Website or the Software to:
+- Break the law;
+- Spread malware, phishing pages, or harmful code;
+- Attack, overload, or mess with websites, networks, GitHub, or project infrastructure;
+- Infringe someone else's intellectual property, privacy, or other rights;
+- Run scams, fraud, harassment, or abuse; or
+- Harm or exploit minors in any way.
 
-- Violate any applicable law or regulation;
-- Distribute malware, phishing content, or harmful code;
-- Disrupt, overload, or interfere with third-party networks, websites, or GitHub and Oops Project infrastructure;
-- Infringe the intellectual property, privacy, or other rights of others;
-- Commit fraud, harassment, or abuse; or
-- Exploit or harm minors in any way.
+If someone abuses community spaces like GitHub Issues, we may restrict their access there.
 
-We may restrict access to project-hosted channels, such as GitHub Issues, if these rules are violated.
+## 6. Other People's Websites & Services {#terms-third-party}
 
-## 6. Third-Party Websites, Search Engines & External Services {#terms-third-party}
+Oops opens the open web — websites you visit, search engines you choose (Google, DuckDuckGo, Kagi, Brave, or your own custom URL), the remote `!bang` shortcut catalog, external links, and extension update hosts.
 
-Oops lets you access content and services operated by third parties, including websites you visit, search providers you select (such as Google, DuckDuckGo, Kagi, Brave, or a custom search URL you configure), the remote `!bang` shortcut catalog, external links, and extension filter lists and updates.
+We don't control, run, or vouch for any of those services. Their own terms and privacy policies apply, and we aren't responsible for what happens on them or any loss that comes from using them.
 
-Oops Project does not control and does not endorse or assume responsibility for the content, accuracy, availability, security, or privacy practices of those third-party destinations. Your use of a third-party service is governed by its own terms and policies. We are not liable for any loss or damage arising from your interactions with third-party sites or services.
+## 7. Bug Reports, Ideas & Contributions {#terms-feedback}
 
-## 7. Feedback & Contributions {#terms-feedback}
+If you send bug reports, feedback, feature requests, or ideas, you let us freely use, tweak, and ship them in Oops without owing you payment, attribution, or any obligation.
 
-If you send feedback, bug reports, feature suggestions, or other ideas, you grant Oops Project a perpetual, irrevocable, worldwide, royalty-free license to use, reproduce, modify, and incorporate that feedback without compensation, attribution, or any obligation to you.
+If you contribute code to the repository, those contributions fall under **Apache License 2.0, Section 5** and the repository's contributing guidelines.
 
-If you contribute source code to the Oops repository, your contribution is governed by **Apache License 2.0, Section 5** and the repository's contribution guidelines.
+## 8. Copyright & Legal Notices {#terms-copyright}
 
-## 8. Copyright & Legal Complaints {#terms-copyright}
+If you believe something hosted on this site or distributed by us infringes your copyright or other rights, email [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me) with:
 
-If you believe content accessible through the Website or Software infringes your copyright or other legal rights, send a notice to [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me). Please include:
+- What work or right is affected;
+- Where it appears (URL or location);
+- How to reach you;
+- A good-faith statement that the use isn't authorized; and
+- A statement that your notice is accurate and you're authorized to act for the rights holder.
 
-- The work or right you say is infringed;
-- The URL or location of the allegedly infringing content;
-- Your contact information;
-- A statement that you have a good-faith belief the use is unauthorized; and
-- A statement that the information in your notice is accurate and that you are authorized to act for the rights holder.
+We'll review valid notices and act appropriately.
 
-We will review valid notices promptly and take appropriate action.
+## 9. No Warranties ("AS IS") {#terms-warranties}
 
-## 9. Disclaimer of Warranties ("AS IS") {#terms-warranties}
+**To the fullest extent allowed by law, this website and Oops are provided "as is" and "as available," with no warranties of any kind — express, implied, or statutory — including merchantability, fitness for a particular purpose, title, non-infringement, or any promise that things will be uninterrupted, bug-free, secure, or free of harmful components.**
 
-**TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE WEBSITE AND THE SOFTWARE ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY. OOPS PROJECT DISCLAIMS ALL IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, AND ANY WARRANTY THAT OPERATION WILL BE UNINTERRUPTED, ERROR-FREE, SECURE, OR FREE OF VIRUSES OR HARMFUL COMPONENTS.**
-
-Some jurisdictions do not allow the exclusion of certain warranties. In those jurisdictions, the exclusions apply only to the extent permitted, and **mandatory statutory rights that cannot be excluded remain unaffected**.
+Some places don't let you waive certain warranties. Where that's true, these disclaimers apply only as far as the law allows, and your non-waivable statutory rights still stand.
 
 ## 10. Limitation of Liability {#terms-liability}
 
-**TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, OOPS PROJECT AND ITS MAINTAINERS AND CONTRIBUTORS ARE NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR LOSS OF DATA, PROFITS, GOODWILL, OR BUSINESS INTERRUPTION, ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE WEBSITE OR THE SOFTWARE.**
+**To the fullest extent allowed by law, Oops and its maintainers and contributors aren't liable for indirect, incidental, special, consequential, exemplary, or punitive damages — or for lost data, lost profits, goodwill, or downtime — arising from your use of (or inability to use) this website or the app.**
 
-To the maximum extent permitted by applicable law, the aggregate liability of Oops Project and its maintainers and contributors for direct damages arising out of these Terms or the Website or Software is limited to the amount you paid for the Software in the prior 12 months, which is **$0**, because Oops is provided free of charge. Where applicable law does not allow a complete cap or requires a non-waivable statutory minimum, that minimum applies.
+To the fullest extent allowed by law, total liability for direct damages related to these Terms, the website, or the app is capped at what you paid for Oops in the past 12 months: **$0**, since it's free. Where local law requires a non-waivable minimum, that minimum applies.
 
-## 11. Indemnification {#terms-indemnification}
+## 11. Responsibility for Claims {#terms-indemnification}
 
-To the extent permitted by applicable law, you agree to defend, indemnify, and hold harmless Oops Project and its maintainers and contributors from and against third-party claims, damages, losses, liabilities, and reasonable expenses arising from your unlawful use of the Website or Software, your breach of these Terms, or your infringement of the rights of others.
+To the extent allowed by law, you agree to defend, indemnify, and hold harmless Oops and its maintainers and contributors from third-party claims, damages, losses, liabilities, and reasonable expenses arising from your unlawful use of the site or app, your breach of these Terms, or your infringement of someone else's rights.
 
-## 12. Termination & Suspension {#terms-termination}
+## 12. Leaving & Changes to Availability {#terms-termination}
 
-You may stop using the Website or Software at any time and may uninstall the Software whenever you choose. Oops Project may discontinue the Software or Website, or restrict access to project-hosted community channels such as GitHub Issues, at any time without notice.
+You can stop using Oops or uninstall it anytime. We may modify, pause, or shut down Oops, this website, or project-hosted community channels at any time without notice.
 
-## 13. Force Majeure {#terms-force-majeure}
+## 13. Things Outside Our Control {#terms-force-majeure}
 
-Oops Project is not liable for any failure or delay caused by events beyond its reasonable control, including hosting provider outages, network failures, natural disasters, war, civil unrest, or legal orders.
+We aren't responsible for delays or failures caused by events outside reasonable control — hosting outages, internet failures, disasters, war, civil unrest, or legal orders.
 
-## 14. Changes to These Terms {#terms-changes}
+## 14. Updates to These Terms {#terms-changes}
 
-We may revise these Terms from time to time. When we do, we will publish the revised Terms on this page and update the **Last Updated** date above. Your continued use of the Website or Software after updated Terms are posted means you accept the revised Terms.
+We may update these Terms from time to time. When we do, we'll post the updated version here and change the **Last Updated** date at the top. Keeping on using the website or Oops after an update means you accept the revised Terms.
 
-## 15. Governing Law & Dispute Resolution {#terms-governing-law}
+## 15. Governing Law & Resolving Disputes {#terms-governing-law}
 
 These Terms are governed by the laws of **India**, without regard to conflict-of-laws rules.
 
-If you have a dispute or concern, you agree to contact us first at [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me) and give us a reasonable **30-day window** to resolve it informally. If the dispute is not resolved informally, you and Oops Project agree that the courts of competent jurisdiction in **India** will handle it. These Terms do not require arbitration.
+If something goes wrong and we need to sort it out, email [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me) first and give us **30 days** to resolve it informally. If we can't sort it out that way, disputes go to the courts of competent jurisdiction in **India**. There is no mandatory arbitration.
 
-## 16. Severability, No Waiver & Entire Agreement {#terms-general}
+## 16. The Rest {#terms-general}
 
-If any provision of these Terms is found invalid or unenforceable, that provision will be severed and the remaining provisions will continue in effect. Our failure to enforce a provision is not a waiver. These Terms, together with the applicable open-source licenses for source code, are the entire agreement between you and Oops Project regarding official executable builds and the Website. Open-source license rights for the source code are not overridden by these Terms.
+If one clause turns out to be invalid or unenforceable, it's dropped and the rest stays in effect. Not enforcing a rule once doesn't mean we waive it forever. These Terms (together with applicable open-source licenses for the source code) are the whole agreement covering official app builds and this website. Open-source source-code rights aren't overridden by these Terms.
 
 ## 17. Contact {#terms-contact}
 
-Questions about these Terms can be sent to [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me). The source code and issue tracker are available at [https://github.com/Gemoed/oops](https://github.com/Gemoed/oops).
+Questions? Email [oopsbrowser@proton.me](mailto:oopsbrowser@proton.me). Source code and issues live at [github.com/oops-browser/oops](https://github.com/oops-browser/oops).

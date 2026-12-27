@@ -1,0 +1,16 @@
+{{- define "main" }}
+<main id="main" class="legal" tabindex="-1">
+    <header class="legal-top">
+        <a class="legal-brand" href="{{ "/" | relURL }}" aria-label="Oops home">
+            {{- partial "oops_mark.html" . -}}
+            <span>Oops</span>
+        </a>
+    </header>
+    <article>
+        <h1>{{ .Title }}</h1>
+        <div class="legal-body">
+            {{- .Content }}
+        </div>
+    </article>
+</main>
+{{- end }}
