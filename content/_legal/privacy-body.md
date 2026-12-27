@@ -1,6 +1,6 @@
 <p class="oops-legal-meta"><strong>Effective Date:</strong> December 21, 2026 · <strong>Last Updated:</strong> December 27, 2026<br><strong>Contact:</strong> <a href="mailto:oopsbrowser@proton.me">oopsbrowser@proton.me</a></p>
 
-Most privacy policies are written to make you stop reading by paragraph two. This one isn't. Below is a straight answer on what Oops keeps on your phone, what leaves it, and where you can shut things off. It covers both the Oops Android browser and the website at `https://oops-browser.github.io/oops-site/`.
+Most privacy policies are written to make you stop reading by paragraph two. This one isn't. Below is a straight answer on what Oops keeps on your phone, what leaves it, and where you can shut things off. It covers both the Oops Android browser and the website at `https://oops-browser.github.io/`.
 
 ## 1. The Short Version {#privacy-summary}
 

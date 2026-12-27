@@ -1,6 +1,6 @@
 <p class="oops-legal-meta"><strong>Effective Date:</strong> December 21, 2026 · <strong>Last Updated:</strong> December 27, 2026<br><strong>Contact:</strong> <a href="mailto:oopsbrowser@proton.me">oopsbrowser@proton.me</a></p>
 
-These Terms cover the Oops website at `https://oops-browser.github.io/oops-site/` and official Oops app builds. They're written so a normal person can actually read them without losing the will to live. They aren't formal legal advice.
+These Terms cover the Oops website at `https://oops-browser.github.io/` and official Oops app builds. They're written so a normal person can actually read them without losing the will to live. They aren't formal legal advice.
 
 ## 1. What These Terms Cover {#terms-scope}
 
